@@ -1,0 +1,119 @@
+/* Global Reset & Body */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #fff;
+  margin: 0;
+  padding: 0;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Header */
+header {
+  text-align: center;
+  background-color: maroon;
+  color: white;
+  padding: 20px 10px;
+}
+
+header img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+header nav {
+  margin-top: 10px;
+}
+
+header nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+}
+
+header nav a:hover {
+  text-decoration: underline;
+}
+
+/* Main */
+main {
+  padding: 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+section {
+  background-color: #fafafa;
+  padding: 20px;
+  margin-bottom: 30px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+}
+
+/* Table */
+table, th, td {
+  border: 1px solid #444;
+  border-collapse: collapse;
+  padding: 8px;
+  text-align: left;
+}
+
+th {
+  background-color: #f2f2f2;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+/* Forms */
+fieldset {
+  margin-bottom: 1em;
+  padding: 1em;
+  border: 1px solid maroon;
+  border-radius: 5px;
+}
+
+legend {
+  font-weight: bold;
+  color: maroon;
+}
+
+label {
+  display: block;
+  margin-top: 0.5em;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 4px;
+  margin-bottom: 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box; /* Clear Box Model demo */
+}
+
+button {
+  background-color: maroon;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #990000;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  background-color: #f9f9f9;
+  padding: 15px;
+  margin-top: 40px;
+  font-size: 0.9em;
+}
